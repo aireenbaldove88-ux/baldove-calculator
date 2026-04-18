@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Multi-Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="terminal-shell">
+    <div class="terminal-topbar">
+      <div class="window-controls">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="window-title">COMPUTER PROGRAMS</div>
+    </div>
+    <div class="terminal-content">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-title">Program menu</div>
+          <div class="sidebar-note">Select a program from the dropdown menu below.</div>
+        </div>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Search programs..." autocomplete="off" />
+        </div>
+        <div class="dropdown-wrap">
+          <label for="programSelect">Choose program</label>
+          <select id="programSelect"></select>
+        </div>
+      </aside>
+      <main class="main-panel">
+        <section class="panel-header">
+          <div>
+            <span class="section-label">Running</span>
+            <h1 id="programTitle">Select a program</h1>
+          </div>
+          <p id="programDescription">Choose a calculator from the dropdown and enter values to run it.</p>
+        </section>
+        <section class="panel-body">
+          <form id="programForm" class="program-form"></form>
+          <div class="result-card">
+            <div class="result-title">Output</div>
+            <pre id="resultOutput">Ready to compute.</pre>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
